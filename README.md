@@ -25,8 +25,6 @@ Account-free, local-first dashboard with focus tracking, journaling, and backup 
 ### [SMHS Photography Competition Portal](https://pixelartclub-smhs.pages.dev/)
 Official portal for Pixel Art Club's Durga Puja Photography Competition at St. Michael's High School, Patna — HTML · CSS · JavaScript
 
-### [PrepTrack](https://github.com/vaibhavvraj/preptrack)
-Student productivity platform built to help organize, track, and complete academic goals — HTML · CSS · JavaScript
 
 ---
 
