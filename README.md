@@ -22,7 +22,7 @@ Live production site featuring responsive layouts, enquiry forms, and dynamic UP
 Browser-based productivity and study workspace — TypeScript · CSS  
 Account-free, local-first dashboard with focus tracking, journaling, and backup export.
 
-### [SMHS Photography Competition Portal](https://github.com/vaibhavvraj/smhs-photo-competition)
+### [SMHS Photography Competition Portal](https://pixelartclub-smhs.pages.dev/)
 Official portal for Pixel Art Club's Durga Puja Photography Competition at St. Michael's High School, Patna — HTML · CSS · JavaScript
 
 ### [PrepTrack](https://github.com/vaibhavvraj/preptrack)
